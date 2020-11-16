@@ -24,6 +24,8 @@ ruby 2.7.2
 
 #### 実行 [1.0.2]
 
+最新まで、systemメソッドを使っていました。
+
 ```markdown
 git clone git@github.com:takkii/himekuri_ts.git
 
@@ -106,6 +108,8 @@ HimekuriTsClass.version
 ```
 
 #### 日本語でGitHub_Headの説明 (1.0.3.1 ~)
+
+※ Open3ライブラリを使い始めます。
 
 ```markdown
 require 'himekurits'
