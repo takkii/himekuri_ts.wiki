@@ -126,4 +126,18 @@ HimekuriTsBasic.after
 HimekuriTsClass.version
 ```
 
+※ Web用
+
+```markdown
+require 'himekurits'
+
+# tscを実行します (型推論)
+HimekuriTsBasicWeb.before
+// erbで呼び出す前に実行します
+
+# node.jsでerbで呼び出せます
+HimekuriTsBasicWeb.after
+// before実行2度目から動作します
+```
+
 ※ MITライセンスです。
