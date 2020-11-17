@@ -116,9 +116,11 @@ require 'himekurits'
 
 # tscを実行します (型推論)
 HimekuriTsBasic.before
+// 最新ではjsファイルを削除したので１度は実行する必要があります。
 
 # node.jsで結果を出力します
 HimekuriTsBasic.after
+// before実行2度目から動作します。
 
 # 日めくりTSのバージョン情報
 HimekuriTsClass.version
