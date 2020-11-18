@@ -126,18 +126,22 @@ HimekuriTsBasic.after
 HimekuriTsClass.version
 ```
 
-※ Web用
+※ Webのためにインスタンスをわけました。
 
 ```markdown
 require 'himekurits'
 
-# tscを実行します (型推論)
-HimekuriTsBasicWeb.before
-// erbで呼び出す前に実行します
+HimekuriTsBasicWebDays.before
+HimekuriTsBasicWebDays.after
+# 時刻を表示 : 2020年11月18日 : 17時59分13秒 : 水曜日
 
-# node.jsでerbで呼び出せます
-HimekuriTsBasicWeb.after
-// before実行2度目から動作します
+HimekuriTsBasicWebJustNow.before
+HimekuriTsBasicWebJustNow.after
+# 令和2年11月18日 : R02.11.18
+
+HimekuriTsBasicWebHimekuri.before
+HimekuriTsBasicWebHimekuri.after
+# 来年の1月1日まであと : 43日です
 ```
 
 ※ MITライセンスです。
