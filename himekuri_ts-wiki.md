@@ -144,4 +144,6 @@ HimekuriTsBasicWebHimekuri.after
 # 来年の1月1日まであと : 43日です
 ```
 
+#### 次のバージョンからテストを導入します。
+
 ※ MITライセンスです。
