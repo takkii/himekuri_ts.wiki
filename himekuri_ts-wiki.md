@@ -127,7 +127,7 @@ HimekuriTsBasic.after
 HimekuriTsClass.version
 ```
 
-※ Webのためにインスタンスをわけました。
+※ GitHub package (1.0.4) ○
 
 ```markdown
 require 'himekurits'
@@ -143,6 +143,16 @@ HimekuriTsBasicWebDays.after
 HimekuriTsBasicWebHimekuri.before
 HimekuriTsBasicWebHimekuri.after
 # 令和2年11月18日 : R02.11.18
+```
+
+### GitHub_HEAD (1.0.4) GitHub package ×
+
+```markdown
+# use Web Class and method.
+
+print HimekuriTsBasicWeb.new.now_before; puts HimekuriTsBasicWeb.new.now_after
+print HimekuriTsBasicWeb.new.day_before; puts HimekuriTsBasicWeb.new.day_after
+print HimekuriTsBasicWeb.new.himekuri_before; puts HimekuriTsBasicWeb.new.himekuri_after
 ```
 
 #### 次のバージョンからテストを導入します。
