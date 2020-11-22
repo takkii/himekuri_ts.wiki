@@ -151,13 +151,16 @@ HimekuriTsBasicWebHimekuri.after
 require 'himekurits'
 # use Web Class and method.
 
-print HimekuriTsBasicWeb.new.now_before; puts HimekuriTsBasicWeb.new.now_after
+HimekuriTsBasicWeb.new.now_before
+HimekuriTsBasicWeb.new.now_after
 # 時刻を表示 : 2020年11月18日 : 17時59分13秒 : 水曜日
 
-print HimekuriTsBasicWeb.new.day_before; puts HimekuriTsBasicWeb.new.day_after
+HimekuriTsBasicWeb.new.day_before
+HimekuriTsBasicWeb.new.day_after
 # 来年の1月1日まであと : 43日です
 
-print HimekuriTsBasicWeb.new.himekuri_before; puts HimekuriTsBasicWeb.new.himekuri_after
+HimekuriTsBasicWeb.new.himekuri_before
+HimekuriTsBasicWeb.new.himekuri_after
 # 令和2年11月18日 : R02.11.18
 ```
 
