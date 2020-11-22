@@ -131,17 +131,17 @@ HimekuriTsClass.version
 ```markdown
 require 'himekurits'
 
-HimekuriTsBasicWebDays.before
-HimekuriTsBasicWebDays.after
-# 時刻を表示 : 2020年11月18日 : 17時59分13秒 : 水曜日
-
 HimekuriTsBasicWebJustNow.before
 HimekuriTsBasicWebJustNow.after
-# 令和2年11月18日 : R02.11.18
+# 時刻を表示 : 2020年11月18日 : 17時59分13秒 : 水曜日
+
+HimekuriTsBasicWebDays.before
+HimekuriTsBasicWebDays.after
+# 来年の1月1日まであと : 43日です
 
 HimekuriTsBasicWebHimekuri.before
 HimekuriTsBasicWebHimekuri.after
-# 来年の1月1日まであと : 43日です
+# 令和2年11月18日 : R02.11.18
 ```
 
 #### 次のバージョンからテストを導入します。
