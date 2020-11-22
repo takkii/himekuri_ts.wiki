@@ -148,6 +148,7 @@ HimekuriTsBasicWebHimekuri.after
 ### GitHub_HEAD (1.0.4) GitHub package ×
 
 ```markdown
+require 'himekurits'
 # use Web Class and method.
 
 print HimekuriTsBasicWeb.new.now_before; puts HimekuriTsBasicWeb.new.now_after
