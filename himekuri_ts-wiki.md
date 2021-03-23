@@ -173,11 +173,12 @@ HimekuriTsBasicWeb.new.himekuri_after
 ./himekuri_ts/lib
 ruby compile.rb
 
-or
+# or
+
 cd himekuri_ts
 ruby ./lib/compile.rb
 
-※ tscで対象ファイルがコンパイルされます。
+# ※ tscで対象ファイルがコンパイルされます。
 ```
 
 ※ v1.0.7からフォルダ構成と、対象ファイルを変更しました。
