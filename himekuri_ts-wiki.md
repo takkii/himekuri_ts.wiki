@@ -173,6 +173,10 @@ HimekuriTsBasicWeb.new.himekuri_after
 ./himekuri_ts/lib
 ruby compile.rb
 
+or
+cd himekuri_ts
+ruby ./lib/compile.rb
+
 ※ tscで対象ファイルがコンパイルされます。
 ```
 
