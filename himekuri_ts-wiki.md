@@ -165,6 +165,13 @@ HimekuriTsBasicWeb.new.himekuri_after
 ```
 
 #### <s>次のバージョンからテストを導入します。</s>
-Travisでrspecが周り、自動テストします。
+<s>Travisでrspecが周り、自動テストします。</s>
+
+```markdown
+./himekuri_ts/lib
+ruby compile.rb
+
+※ tscで対象ファイルがコンパイルされます。
+```
 
 ※ MITライセンスです。
