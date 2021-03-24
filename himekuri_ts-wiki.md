@@ -171,14 +171,14 @@ HimekuriTsBasicWeb.new.himekuri_after
 
 ```markdown
 ./himekuri_ts/lib
-ruby compile.rb
+ruby delete.rb # ファイル削除
+ruby compile.rb # コンパイル後ファイル生成
 
 # or
 
 cd himekuri_ts
+ruby ./lib/delete.rb
 ruby ./lib/compile.rb
-
-# ※ tscで対象ファイルがコンパイルされます。
 ```
 
 ※ v1.0.7からフォルダ構成と、対象ファイルを変更しました。
