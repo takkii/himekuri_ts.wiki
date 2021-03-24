@@ -171,8 +171,12 @@ HimekuriTsBasicWeb.new.himekuri_after
 
 ```markdown
 ./himekuri_ts/lib
-ruby delete.rb # ファイル削除
-ruby compile.rb # コンパイル後ファイル生成
+
+# ファイル削除
+ruby delete.rb
+
+# コンパイル後ファイル生成
+ruby compile.rb
 
 # or
 
