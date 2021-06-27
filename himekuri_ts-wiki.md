@@ -2,7 +2,7 @@
 
 ※ MITライセンスです。
 
-#### 環境
+#### 旧バージョンの環境 (記録用)
 
 ```markdown
 # nvm (version manager)
