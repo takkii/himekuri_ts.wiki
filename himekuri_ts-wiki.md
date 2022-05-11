@@ -203,9 +203,9 @@ ruby ./lib/compile.rb
 # Gemfile
 gem 'himekuri_ts'
 
+# controller
 require 'himekurits'
 
-# controller
 @himekuri = HimekuriTsBasicWeb.new.node_running_web_days
 # @himekuri = HimekuriTsBasicWeb.new.node_running_web_now
 # @himekuri = HimekuriTsBasicWeb.new.node_running_web_himekuri
