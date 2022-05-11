@@ -194,3 +194,18 @@ ruby ./lib/compile.rb
 令和4年5月4日 : R04.5.4 : [和風月] → [皐月]
 日めくり数え番号 : 1.0.9
 ```
+
+```markdown
+# Gemfile
+gem 'himekuri_ts'
+
+require 'himekurits'
+
+# controller
+@himekuri = HimekuriTsBasicWeb.new.node_running_web_days
+# @himekuri = HimekuriTsBasicWeb.new.node_running_web_now
+# @himekuri = HimekuriTsBasicWeb.new.node_running_web_himekuri
+
+# views
+<%= @himekuri %> 
+```
