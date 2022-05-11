@@ -195,6 +195,10 @@ ruby ./lib/compile.rb
 日めくり数え番号 : 1.0.9
 ```
 
+#### Railsで使うには
+
+※ (Rails7で動作確認)
+
 ```markdown
 # Gemfile
 gem 'himekuri_ts'
