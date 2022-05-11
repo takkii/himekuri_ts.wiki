@@ -160,7 +160,12 @@ HimekuriTsBasicWeb.new.himekuri_after
 ```
 
 #### <s>次のバージョンからテストを導入します。</s>
-<s>Travisでrspecが周り、自動テストします。</s>
+
+```markdown
+Travisでrspecを使った自動テストは解除しました。
+```
+
+※ 現在、GitHub Actionsは選択肢ですがまだ自動テストを設置する予定はありません。
 
 ```markdown
 ./himekuri_ts/lib
