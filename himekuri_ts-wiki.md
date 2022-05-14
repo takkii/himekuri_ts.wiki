@@ -226,6 +226,6 @@ end
 
 [所感]
 
-> TypeScriptで変換したJavaScript(Node.jsなど)のファイルがRubyのインスタンスとしてRails側で呼び出せることがわかりました。
+> TypeScriptで変換したJavaScriptがRubyのインスタンスとしてRails側で呼び出せることがわかりました。
 
 > 応用すれば、RustやC++で拡張しなくてもJSでWebアプリに機能として組み込めるということです。
