@@ -211,10 +211,15 @@ gem 'himekuri_ts'
 # controller
 require 'himekurits'
 
+def index
 # @himekuri = HimekuriTsBasicWeb.new.node_running_web_days
 # @himekuri = HimekuriTsBasicWeb.new.node_running_web_now
-@himekuri = HimekuriTsBasicWeb.new.node_running_web_himekuri
+  @himekuri = HimekuriTsBasicWeb.new.node_running_web_himekuri
+end
 
 # views
-<%= @himekuri %> 
+<%= @himekuri %>
+
+# output example
+令和4年5月14日 : R04.5.14
 ```
