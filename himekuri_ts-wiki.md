@@ -2,19 +2,7 @@
 
 MITライセンスです。
 
-#### 旧バージョンの環境 (記録用)
-
-```markdown
-# nodenv (version manager)
-node_version: v16.15.0
-typescript: 4.6.4
-# wrote the path to v16.15.0 for the text editor.
-
-# rbenv (version manager)
-ruby 3.1.2
-```
-
-デフォルトの出力
+#### デフォルトの出力
 
 > 時刻を表示 : 2020年11月15日 : 10時28分28秒 : 日曜日
 
