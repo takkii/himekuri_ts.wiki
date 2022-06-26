@@ -212,13 +212,16 @@ def index
 # @himekuri = HimekuriTsBasicWeb.new.node_running_web_days
 # @himekuri = HimekuriTsBasicWeb.new.node_running_web_now
   @himekuri = HimekuriTsBasicWeb.new.node_running_web_himekuri
+  @locale = HimekuriTsBasicWeb.new.node_running_web_locale
 end
 
 # views
-<%= @himekuri %>
+<%= @himekuri %>:<%= @locale %>
 
 # output example
-令和4年5月14日 : R04.5.14
+令和4年5月14日 : R04.5.14:日本語
+
+※ ja.jp.UTF-8環境のみ日本語と表示されます。
 ```
 
 [所感]
