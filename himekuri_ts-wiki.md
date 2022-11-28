@@ -1,6 +1,12 @@
 ### 日めくりの TypeScript 版
 
-MITライセンスです。
+```markdown
+# HEAD版
+
+Node.js : 18.12.1
+```
+
+※ MITライセンスです。
 
 #### デフォルトの出力
 
